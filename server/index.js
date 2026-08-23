@@ -58,9 +58,35 @@ department, municipality, or local authority could take.
 Give a score from 0 to 100 based on urgency, public impact,
 and infrastructure importance.
 
-IMPORTANT:
-Respond ONLY in ${selectedLanguage}.
-Do not respond in English unless the selected language is English.
+Citizen request:
+"${problem}"
+
+Selected output language:
+${selectedLanguage}
+
+IMPORTANT LANGUAGE RULES:
+
+The citizen's problem may be written in Hindi, Marathi, English, or a mixture of languages.
+
+First understand the actual meaning of the citizen's problem.
+Do NOT treat the citizen's language as English just because the text contains Roman Hindi.
+
+The selected language controls ONLY the language of your final answer.
+
+If selected language is Hindi:
+- Respond completely in Hindi (Devanagari script).
+- Understand Hindi written in Roman/English letters too.
+- Example: "Hamare gaon mein peene ka paani nahi aa raha hai"
+  means "हमारे गांव में पीने का पानी नहीं आ रहा है।"
+
+If selected language is Marathi:
+- Respond completely in Marathi (Devanagari script).
+- Understand Marathi written in Roman/English letters too.
+
+If selected language is English:
+- Respond completely in English.
+
+Never change the selected output language.
 
 Keep the response concise and practical.
       `,
