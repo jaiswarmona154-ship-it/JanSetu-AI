@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { indiaRequests } from "./data";
 import "./App.css";
+import MapView from "./MapView";
 
 function App() {
   const [showForm, setShowForm] = useState(false);
@@ -186,6 +187,11 @@ const hotspots = indiaRequests
     ))}
   </tbody>
 </table>
+<h2>🗺️ India Development Hotspots</h2>
+
+<div className="map-container">
+  <MapView requests={indiaRequests} />
+</div>
 
 <h2>🔥 High-Demand Hotspots</h2>
 

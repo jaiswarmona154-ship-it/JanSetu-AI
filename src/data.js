@@ -6,6 +6,8 @@ export const indiaRequests = [
     category: "Water",
     urgency: "High",
     priority: 92,
+    lat: 19.0760,
+    lng: 72.8777,
   },
   {
     id: 2,
@@ -14,6 +16,8 @@ export const indiaRequests = [
     category: "Roads",
     urgency: "High",
     priority: 88,
+    lat: 26.8467,
+    lng: 80.9462,
   },
   {
     id: 3,
@@ -22,6 +26,8 @@ export const indiaRequests = [
     category: "Healthcare",
     urgency: "High",
     priority: 90,
+    lat: 25.5941,
+    lng: 85.1376,
   },
   {
     id: 4,
@@ -30,6 +36,8 @@ export const indiaRequests = [
     category: "Water",
     urgency: "Medium",
     priority: 74,
+    lat: 26.9124,
+    lng: 75.7873,
   },
   {
     id: 5,
@@ -38,6 +46,8 @@ export const indiaRequests = [
     category: "Sanitation",
     urgency: "Medium",
     priority: 68,
+    lat: 13.0827,
+    lng: 80.2707,
   },
   {
     id: 6,
@@ -46,6 +56,8 @@ export const indiaRequests = [
     category: "Electricity",
     urgency: "High",
     priority: 85,
+    lat: 22.5726,
+    lng: 88.3639,
   },
   {
     id: 7,
@@ -54,6 +66,8 @@ export const indiaRequests = [
     category: "Education",
     urgency: "Medium",
     priority: 71,
+    lat: 23.2599,
+    lng: 77.4126,
   },
   {
     id: 8,
@@ -62,6 +76,8 @@ export const indiaRequests = [
     category: "Public Transport",
     urgency: "Medium",
     priority: 76,
+    lat: 12.9716,
+    lng: 77.5946,
   },
   {
     id: 9,
@@ -70,6 +86,8 @@ export const indiaRequests = [
     category: "Water",
     urgency: "Low",
     priority: 55,
+    lat: 23.0225,
+    lng: 72.5714,
   },
   {
     id: 10,
@@ -78,5 +96,7 @@ export const indiaRequests = [
     category: "Healthcare",
     urgency: "High",
     priority: 87,
+    lat: 20.2961,
+    lng: 85.8245,
   },
 ];
