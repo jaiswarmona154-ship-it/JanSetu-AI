@@ -1,0 +1,463 @@
+/* =========================================================
+   JANSETU AI - MAIN PAGE
+   ========================================================= */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+
+/* =========================================================
+   HEADER - JanSetu AI title and subtitle
+   ========================================================= */
+
+.header {
+  background: #0b3d91;
+  color: white;
+  padding: 28px 40px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.header p {
+  margin: 8px 0 0;
+  opacity: 0.9;
+}
+
+
+/* =========================================================
+   MAIN CONTENT CONTAINER
+   ========================================================= */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+
+/* =========================================================
+   LANGUAGE SECTION
+   English / Hindi / Marathi buttons
+   ========================================================= */
+
+.language-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.language-section span {
+  font-weight: bold;
+}
+
+.language-btn {
+  background: white;
+  color: #0b3d91;
+  border: 2px solid #d5deeb;
+  padding: 9px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.language-btn:hover {
+  background: #eef4ff;
+  border-color: #0b3d91;
+}
+
+.language-btn.active {
+  background: #0b3d91;
+  color: white;
+  border-color: #0b3d91;
+}
+
+
+/* =========================================================
+   DASHBOARD STATISTICS CARDS
+   Citizen Requests / High / Medium / Low
+   ========================================================= */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 20px 0 30px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e1e7ef;
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+.card h2 {
+  margin-bottom: 0;
+  font-size: 30px;
+}
+
+
+/* =========================================================
+   INDIA DEVELOPMENT DEMAND TABLE
+   State / District / Category / Urgency / Priority
+   ========================================================= */
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 20px 0 30px;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 13px;
+  border: 1px solid #e1e5eb;
+  text-align: left;
+}
+
+.dashboard-table th {
+  background: #eaf0f8;
+  color: #172033;
+  font-weight: bold;
+}
+
+.dashboard-table tr:hover {
+  background: #f7faff;
+}
+
+
+/* =========================================================
+   HIGH-DEMAND HOTSPOTS
+   ========================================================= */
+
+.hotspot {
+  background: white;
+  padding: 16px;
+  margin: 12px 0;
+  border-left: 5px solid #d32f2f;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.hotspot strong {
+  font-size: 16px;
+}
+
+.hotspot p {
+  margin-bottom: 0;
+  color: #555;
+}
+
+
+/* =========================================================
+   CITIZEN REQUEST FORM
+   Problem textarea
+   ========================================================= */
+
+textarea {
+  width: 100%;
+  max-width: 700px;
+  min-height: 130px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: 2px solid #0b3d91;
+  border-color: #0b3d91;
+}
+
+
+/* =========================================================
+   ALL BUTTONS
+   ========================================================= */
+
+button {
+  padding: 10px 16px;
+  margin: 6px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+/* =========================================================
+   VOICE INPUT BUTTON
+   🎤 Speak Your Problem
+   ========================================================= */
+
+.voice-button {
+  background: #f1f5f9;
+  color: #172033;
+  border: 1px solid #cbd5e1;
+}
+
+
+/* =========================================================
+   AI ANALYZE BUTTON
+   🤖 Analyze with AI
+   ========================================================= */
+
+.ai-button {
+  background: #0b3d91;
+  color: white;
+  font-weight: bold;
+}
+
+
+/* =========================================================
+   SUBMIT REQUEST BUTTON
+   ========================================================= */
+
+.submit-button {
+  background: #0b3d91;
+  color: white;
+  font-weight: bold;
+  padding: 12px 20px;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+
+.back-button {
+  background: #e5e7eb;
+  color: #172033;
+}
+
+
+/* =========================================================
+   AI ANALYSIS RESULT
+   Category / Urgency / Summary / Government Action
+   ========================================================= */
+
+   /* =========================================================
+   AI ANALYSIS BOX
+   ========================================================= */
+
+.ai-result {
+  background: linear-gradient(135deg, #ffffff, #f4f8ff);
+  padding: 24px;
+  margin-top: 24px;
+  border-radius: 14px;
+  border: 1px solid #dbe5f3;
+  border-left: 5px solid #0b3d91;
+  box-shadow: 0 5px 18px rgba(11, 61, 145, 0.12);
+}
+
+.ai-result h2 {
+  margin-top: 0;
+  color: #0b3d91;
+  font-size: 22px;
+}
+
+.ai-result pre {
+  white-space: pre-wrap;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #334155;
+  font-size: 15px;
+}
+
+/* =========================================================
+   LANGUAGE SELECT - fallback styling
+   ========================================================= */
+
+select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+
+/* =========================================================
+   MOBILE / SMALL SCREEN
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header {
+    padding: 22px;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  .dashboard-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .language-section {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .language-btn {
+    width: 100%;
+    max-width: 220px;
+  }
+
+  button {
+    margin: 5px 2px;
+  }
+}
+/* =========================================================
+   RECENT CITIZEN REQUESTS
+   ========================================================= */
+
+.request-card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  border: 1px solid #e1e7ef;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.06);
+}
+
+.request-card h3 {
+  margin-top: 0;
+  color: #0b3d91;
+}
+
+.request-problem {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.request-language {
+  display: inline-block;
+  background: #eef4ff;
+  color: #0b3d91;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.request-analysis {
+  background: #f8fafc;
+  padding: 15px;
+  border-left: 4px solid #0b3d91;
+  border-radius: 6px;
+}
+
+.request-analysis pre {
+  white-space: pre-wrap;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.empty-requests {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  color: #64748b;
+  border: 1px dashed #cbd5e1;
+}
+h2{
+  color:#172033;
+  font-weight: bold;
+}
+/* =========================================================
+   SUBMIT YOUR PROBLEM - FORM BOX
+   ========================================================= */
+
+.request-form {
+  color:#0b3d91
+  background: white;
+  padding: 28px;
+  margin: 30px 0;
+  border-radius: 14px;
+  border: 1px solid #dbe3ee;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Form title */
+.request-form h2 {
+  margin-top: 0;
+  color: #0b3d91;
+  font-size: 24px;
+}
+
+/* Problem textarea */
+.request-form textarea {
+  width: 100%;
+  max-width: 700px;
+  min-height: 140px;
+  padding: 14px;
+  box-sizing: border-box;
+  border: 1px solid #4d85c9;
+  border-radius: 10px;
+  font-size: 15px;
+  resize: vertical;
+}
+
+/* Textarea when clicked */
+.request-form textarea:focus {
+  outline: none;
+  border-color: #0b3d91;
+  box-shadow: 0 0 0 3px rgba(11, 61, 145, 0.12);
+}
